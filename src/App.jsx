@@ -33,6 +33,11 @@ const copy = {
     insightsLangNote: "",
     insights: [
       {
+        title: "Where can you see the BESS pipeline in Southeast Europe?",
+        meta: "Article · November 2026",
+        href: "/bess-pipeline-southeast-europe.html",
+      },
+      {
         title: "Which database lists solar and BESS projects in the Balkans?",
         meta: "Article · November 2026",
         href: "/which-database-solar-bess-balkans.html",
@@ -142,6 +147,11 @@ const copy = {
     insightsCta: "Прочети статията",
     insightsLangNote: "на английски език",
     insights: [
+      {
+        title: "Къде се вижда BESS pipeline-ът в Югоизточна Европа?",
+        meta: "Статия · ноември 2026",
+        href: "/bess-pipeline-yugoiztochna-evropa.html",
+      },
       {
         title: "Коя база данни показва PV и BESS проектите на Балканите?",
         meta: "Статия · ноември 2026",
